@@ -8,18 +8,26 @@
     "userInterfaceStyle": "light",
     "newArchEnabled": true,
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.rangamma.luggagetrackerapp",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
     },
     "android": {
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
-      }
+      },
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO"
+      ],
+      "package": "com.rangamma.luggagetrackerapp"
     },
     "web": {
       "bundler": "metro"
     },
-    
     "plugins": [
       "expo-router",
       [
@@ -33,8 +41,15 @@
         {
           "photosPermission": "Allow app to access your photos to select luggage images."
         }
-      ]
+      ],
+      "expo-font"
     ],
-    "scheme": "luggage-tracker"
+    "scheme": "luggage-tracker",
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "8b026245-085a-4822-bd62-50a9d400949f"
+      }
+    }
   }
 }
